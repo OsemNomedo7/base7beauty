@@ -5,7 +5,7 @@ import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { label: "Início", path: "/" },
-  { label: "Estética", path: "/estetica" },
+  { label: "Estética e Beleza", path: "/estetica" },
   { label: "Sobre", path: "/sobre" },
   { label: "Contato", path: "/contato" },
 ];
