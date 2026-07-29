@@ -30,7 +30,6 @@ const STATIC_IMAGES = [
   { src: "service-manicure.jpg", destDir: "services" },
   { src: "service-progressiva.jpg", destDir: "services" },
   { src: "service-unha-gel.jpg", destDir: "services" },
-  { src: "hero-banner.jpg", destDir: "hero" },
 ];
 
 function copyStaticImages() {
@@ -83,7 +82,8 @@ const services = [
 
 const homeHeroSlides = [
   {
-    image: "/images/hero/hero-banner.jpg",
+    image:
+      "https://farmaciaprimavita.com.br/wp-content/uploads/2023/01/woman-a-beauty-salon-making-cosmetic-procedures-scaled.jpg",
     subtitle: "Estética e bem-estar",
     title: "SEU SALÃO,",
     highlight: "SEU SISTEMA",
@@ -94,7 +94,7 @@ const homeHeroSlides = [
   },
   {
     image:
-      "https://farmaciaprimavita.com.br/wp-content/uploads/2023/01/woman-a-beauty-salon-making-cosmetic-procedures-scaled.jpg",
+      "https://abisa.com.br/site/wp-content/uploads/Beleza-ao-fazer-compras-as-mulheres-prestam-atencao-aos-especialistas-homens-sites-.jpeg",
     subtitle: "Estética e cuidados",
     title: "CUIDE-SE",
     highlight: "VOCÊ MERECE",
