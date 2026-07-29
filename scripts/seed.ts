@@ -2,13 +2,14 @@
  * Rodar uma única vez, localmente:
  *   SUPABASE_SERVICE_ROLE_KEY=<sua-service-role-key> npm run seed
  * A service_role key nunca deve ir para .env.local nem ser commitada. */
-import "dotenv/config";
+import dotenv from "dotenv";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createClient } from "@supabase/supabase-js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+dotenv.config({ path: path.resolve(__dirname, "../.env.local") });
 
 const SUPABASE_URL = process.env.VITE_SUPABASE_URL;
 const SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
