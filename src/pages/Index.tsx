@@ -8,7 +8,8 @@ import type { HomeHeroSlide, HomeInstitutional } from "@/types/content";
 
 const Index = () => {
   const { data: services = [] } = useServices();
-  const { data: heroSlides = [] } = useSiteContent<HomeHeroSlide[]>("home_hero_slides");
+  const { data: heroSlidesData } = useSiteContent<HomeHeroSlide[]>("home_hero_slides");
+  const heroSlides = heroSlidesData ?? [];
   const { data: institutional } = useSiteContent<HomeInstitutional>("home_institutional");
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
