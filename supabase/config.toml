@@ -1,0 +1,5 @@
+project_id = "ffonoarmsjlxrentsrpb"
+
+# Chamada pelo BASE7 CARE (monitoramento externo) sem token do Supabase.
+[functions.health]
+verify_jwt = false
